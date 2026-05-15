@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8" />
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    />
+
+    <title>NexusOne Admin</title>
+
+    <link
+        rel="stylesheet"
+        href="./assets/css/main.css"
+    />
+
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-header">
+
+                <h2>NexusOne</h2>
+
+                <span>
+                    Enterprise IFM
+                </span>
+
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <button data-module="dashboard">
+                    Dashboard
+                </button>
+
+                <button data-module="service_operations">
+                    Service Operations
+                </button>
+
+                <button data-module="workforce">
+                    Workforce
+                </button>
+
+                <button data-module="support">
+                    Support
+                </button>
+
+                <button data-module="financial">
+                    Financial
+                </button>
+
+                <button data-module="analytics">
+                    Analytics
+                </button>
+
+                <button data-module="users">
+                    Users
+                </button>
+
+                <button data-module="activity">
+                    Activity
+                </button>
+
+                <button data-module="documents">
+                    Documents
+                </button>
+
+                <button data-module="settings">
+                    Settings
+                </button>
+
+            </nav>
+
+        </aside>
+
+        <!-- MAIN -->
+
+        <main class="main-layout">
+
+            <!-- TOPBAR -->
+
+            <header class="topbar">
+
+                <div class="topbar-left">
+
+                    <h1>
+                        Enterprise Operations
+                    </h1>
+
+                </div>
+
+                <div class="topbar-right">
+
+                   <button data-module="notifications">
+    Notifications
+</button>
+
+                    <button>
+                        Admin
+                    </button>
+
+                </div>
+
+            </header>
+
+            <!-- DYNAMIC CONTENT -->
+
+            <section id="app-content">
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="./assets/js/router.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+    <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+    <script src="./assets/js/socket.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,138 @@
+<div class="users-module">
+
+    <!-- HEADER -->
+
+    <div class="users-header">
+
+        <div>
+
+            <h1>
+                User Management
+            </h1>
+
+            <p>
+                Manage enterprise users, permissions and operational access
+            </p>
+
+        </div>
+
+        <button class="add-user-btn">
+            Add User
+        </button>
+
+    </div>
+
+    <!-- USER ANALYTICS -->
+
+    <div class="users-analytics">
+
+        <div class="analytics-card">
+
+            <span>Total Users</span>
+
+            <h2 id="totalUsers">
+                --
+            </h2>
+
+        </div>
+
+        <div class="analytics-card">
+
+            <span>Clients</span>
+
+            <h2 id="totalClients">
+                --
+            </h2>
+
+        </div>
+
+        <div class="analytics-card">
+
+            <span>Technicians</span>
+
+            <h2 id="totalTechnicians">
+                --
+            </h2>
+
+        </div>
+
+        <div class="analytics-card">
+
+            <span>Administrators</span>
+
+            <h2 id="totalAdmins">
+                --
+            </h2>
+
+        </div>
+
+    </div>
+
+    <!-- FILTERS -->
+
+    <div class="users-filters">
+
+        <input
+            type="text"
+            placeholder="Search users..."
+        />
+
+        <select>
+
+            <option>
+                All Roles
+            </option>
+
+            <option>
+                USER
+            </option>
+
+            <option>
+                TECHNICIAN
+            </option>
+
+            <option>
+                ADMIN
+            </option>
+
+        </select>
+
+    </div>
+
+    <!-- USERS TABLE -->
+
+    <div class="users-table-card">
+
+        <table class="users-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Name</th>
+
+                    <th>Email</th>
+
+                    <th>Role</th>
+
+                    <th>Services</th>
+
+                    <th>Status</th>
+
+                    <th>Actions</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="usersTableBody">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>

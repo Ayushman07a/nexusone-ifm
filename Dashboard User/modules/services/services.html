@@ -1,0 +1,151 @@
+<div class="services-module">
+
+    <!-- HEADER -->
+
+    <div class="services-header">
+
+        <div>
+
+            <h1>
+                Service Operations
+            </h1>
+
+            <p>
+                Create and monitor enterprise facility service requests
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- REQUEST FORM -->
+
+    <div class="request-layout">
+
+        <!-- FORM -->
+
+        <div class="request-form-card">
+
+            <h3>
+                Create Service Request
+            </h3>
+
+            <form id="serviceForm">
+
+                <div class="form-group">
+
+                    <label>
+                        Service Title
+                    </label>
+
+                    <input
+                        type="text"
+                        id="title"
+                        placeholder="Enter service request title"
+                        required
+                    />
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>
+                        Service Category
+                    </label>
+
+                    <select id="category">
+
+                        <option>
+                            Electrical
+                        </option>
+
+                        <option>
+                            Plumbing
+                        </option>
+
+                        <option>
+                            HVAC
+                        </option>
+
+                        <option>
+                            Security
+                        </option>
+
+                        <option>
+                            Housekeeping
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>
+                        Priority
+                    </label>
+
+                    <select id="priority">
+
+                        <option>
+                            Low
+                        </option>
+
+                        <option>
+                            Medium
+                        </option>
+
+                        <option>
+                            High
+                        </option>
+
+                        <option>
+                            Critical
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>
+                        Description
+                    </label>
+
+                    <textarea
+                        id="description"
+                        rows="5"
+                        placeholder="Describe the operational issue..."
+                    ></textarea>
+
+                </div>
+
+                <button
+                    type="submit"
+                    class="submit-btn"
+                >
+                    Submit Request
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- ACTIVE REQUESTS -->
+
+        <div class="requests-card">
+
+            <h3>
+                Active Requests
+            </h3>
+
+            <div id="requestsContainer">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

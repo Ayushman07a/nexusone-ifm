@@ -1,0 +1,140 @@
+.invoices-module {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 28px;
+}
+
+.invoices-header h1 {
+
+    font-size: 34px;
+
+    color: #09253F;
+}
+
+.invoices-header p {
+
+    margin-top: 8px;
+
+    color: rgba(9,37,63,0.65);
+}
+
+.invoice-kpis {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 24px;
+}
+
+.invoice-card {
+
+    background: white;
+
+    padding: 28px;
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 10px 30px rgba(9,37,63,0.05);
+}
+
+.invoice-card span {
+
+    color: rgba(9,37,63,0.65);
+}
+
+.invoice-card h2 {
+
+    margin-top: 14px;
+
+    font-size: 38px;
+
+    color: #09253F;
+}
+
+.invoice-table-card {
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 24px;
+
+    box-shadow:
+        0 10px 30px rgba(9,37,63,0.05);
+
+    overflow-x: auto;
+}
+
+.invoice-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+}
+
+.invoice-table th {
+
+    text-align: left;
+
+    padding: 18px;
+
+    background:
+        rgba(9,37,63,0.04);
+
+    color: #09253F;
+}
+
+.invoice-table td {
+
+    padding: 18px;
+
+    border-bottom:
+        1px solid rgba(9,37,63,0.06);
+}
+
+.invoice-status {
+
+    padding: 8px 14px;
+
+    border-radius: 999px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+.pending {
+
+    background:
+        rgba(245,158,11,0.12);
+
+    color: #F59E0B;
+}
+
+.paid {
+
+    background:
+        rgba(16,185,129,0.12);
+
+    color: #10B981;
+}
+
+.download-btn {
+
+    background: #09253F;
+
+    color: white;
+
+    border: none;
+
+    padding: 10px 14px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+}

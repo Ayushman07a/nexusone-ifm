@@ -1,0 +1,113 @@
+.analytics-module {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 28px;
+}
+
+.analytics-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+.analytics-header h1 {
+
+    font-size: 34px;
+
+    color: #09253F;
+}
+
+.analytics-header p {
+
+    margin-top: 8px;
+
+    color: rgba(9,37,63,0.65);
+}
+
+.export-btn {
+
+    background: #F26722;
+
+    color: white;
+
+    border: none;
+
+    padding: 14px 24px;
+
+    border-radius: 14px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+.analytics-kpis {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 24px;
+}
+
+.analytics-card {
+
+    background: white;
+
+    padding: 28px;
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 10px 30px rgba(9,37,63,0.05);
+}
+
+.analytics-card span {
+
+    color: rgba(9,37,63,0.65);
+}
+
+.analytics-card h2 {
+
+    margin-top: 14px;
+
+    font-size: 38px;
+
+    color: #09253F;
+}
+
+.charts-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 24px;
+}
+
+.chart-box {
+
+    background: white;
+
+    padding: 28px;
+
+    border-radius: 24px;
+
+    min-height: 420px;
+
+    box-shadow:
+        0 10px 30px rgba(9,37,63,0.05);
+}
+
+.chart-box h3 {
+
+    margin-bottom: 24px;
+
+    color: #09253F;
+}

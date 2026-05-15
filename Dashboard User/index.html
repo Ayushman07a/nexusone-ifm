@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8" />
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    />
+
+    <title>NexusOne Client Portal</title>
+
+    <link
+        rel="stylesheet"
+        href="./assets/css/main.css"
+    />
+
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-header">
+
+                <h2>NexusOne</h2>
+
+                <span>
+                    Client Portal
+                </span>
+
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <button data-module="dashboard">
+                    Dashboard
+                </button>
+
+                <button data-module="services">
+                    Services
+                </button>
+
+                <button data-module="invoices">
+                    Invoices
+                </button>
+
+                <button data-module="tracking">
+                   Tracking
+                </button>
+
+                <button data-module="support">
+                    Support
+                </button>
+
+                <button data-module="notifications">
+                    Notifications
+                </button>
+
+                <button data-module="documents">
+                    Documents
+                </button>
+
+                <button data-module="settings">
+                    Settings
+                </button>
+
+            </nav>
+
+        </aside>
+
+        <!-- MAIN -->
+
+        <main class="main-layout">
+
+            <!-- TOPBAR -->
+
+            <header class="topbar">
+
+                <div class="topbar-left">
+
+                    <h1>
+                        Client Operations Portal
+                    </h1>
+
+                </div>
+
+                <div class="topbar-right">
+
+                    <button>
+                        Notifications
+                    </button>
+
+                    <button>
+                        Profile
+                    </button>
+
+                </div>
+
+            </header>
+
+            <!-- CONTENT -->
+
+            <section id="app-content">
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="./assets/js/router.js"></script>
+   <script src="./assets/js/socket.js"></script>
+    <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+
+</body>
+
+</html>

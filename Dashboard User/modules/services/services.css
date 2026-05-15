@@ -1,0 +1,181 @@
+.services-module {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 28px;
+}
+
+.services-header h1 {
+
+    font-size: 34px;
+
+    color: #09253F;
+}
+
+.services-header p {
+
+    margin-top: 8px;
+
+    color: rgba(9,37,63,0.65);
+}
+
+.request-layout {
+
+    display: grid;
+
+    grid-template-columns: 1.2fr 1fr;
+
+    gap: 24px;
+}
+
+.request-form-card,
+.requests-card {
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 28px;
+
+    box-shadow:
+        0 10px 30px rgba(9,37,63,0.05);
+}
+
+.request-form-card h3,
+.requests-card h3 {
+
+    margin-bottom: 24px;
+
+    color: #09253F;
+}
+
+.form-group {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+    margin-bottom: 20px;
+}
+
+.form-group label {
+
+    font-weight: 600;
+
+    color: #09253F;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+
+    border: none;
+
+    background:
+        rgba(9,37,63,0.04);
+
+    padding: 16px;
+
+    border-radius: 14px;
+
+    outline: none;
+
+    font-size: 14px;
+}
+
+.submit-btn {
+
+    background: #F26722;
+
+    color: white;
+
+    border: none;
+
+    padding: 16px 22px;
+
+    border-radius: 14px;
+
+    cursor: pointer;
+
+    width: 100%;
+
+    font-weight: 600;
+}
+
+.request-item {
+
+    padding: 20px 0;
+
+    border-bottom:
+        1px solid rgba(9,37,63,0.06);
+}
+
+.request-item h4 {
+
+    color: #09253F;
+}
+
+.request-item p {
+
+    margin-top: 10px;
+
+    color: rgba(9,37,63,0.65);
+}
+
+.request-meta {
+
+    margin-top: 12px;
+
+    display: flex;
+
+    gap: 10px;
+
+    flex-wrap: wrap;
+}
+
+.request-badge {
+
+    padding: 8px 14px;
+
+    border-radius: 999px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+.low {
+
+    background:
+        rgba(16,185,129,0.12);
+
+    color: #10B981;
+}
+
+.medium {
+
+    background:
+        rgba(59,130,246,0.12);
+
+    color: #3B82F6;
+}
+
+.high {
+
+    background:
+        rgba(245,158,11,0.12);
+
+    color: #F59E0B;
+}
+
+.critical {
+
+    background:
+        rgba(239,68,68,0.12);
+
+    color: #EF4444;
+}

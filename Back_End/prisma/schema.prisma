@@ -1,0 +1,160 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model bookings {
+  id         Int      @id @default(autoincrement())
+  title      String?  @db.VarChar(255)
+  status     String?  @default("Pending") @db.VarChar(50)
+  progress   Int?     @default(0)
+  created_at DateTime @default(now()) @db.Timestamp(0)
+
+  user_id    Int?
+
+  users      users?   @relation(fields: [user_id], references: [id])
+  assigned_to   Int?
+assigned_user users? @relation("AssignedTechnician", fields: [assigned_to], references: [id])
+
+tracking booking_tracking[]
+invoice invoices[]
+}
+
+model contacts {
+  id         Int      @id @default(autoincrement())
+  name       String?  @db.VarChar(255)
+  email      String?  @db.VarChar(255)
+  subject    String?  @db.VarChar(255)
+  message    String?  @db.Text
+  created_at DateTime @default(now()) @db.Timestamp(0)
+}
+
+model facilities {
+  id            Int      @id @default(autoincrement())
+  facility_name String?  @db.VarChar(255)
+  created_at    DateTime @default(now()) @db.Timestamp(0)
+}
+
+model tickets {
+  id          Int      @id @default(autoincrement())
+  subject     String?  @db.VarChar(255)
+  message     String?  @db.Text
+  status      String?  @default("Open") @db.VarChar(50)
+  priority    String?  @default("Medium") @db.VarChar(50)
+  created_at  DateTime @default(now()) @db.Timestamp(0)
+
+  user_id     Int?
+
+  users       users?   @relation(fields: [user_id], references: [id])
+}
+model invoices {
+
+  id           Int      @id @default(autoincrement())
+
+  amount       Float
+
+  status       String?  @default("Pending") @db.VarChar(50)
+
+  description  String?  @db.Text
+
+  created_at   DateTime @default(now()) @db.Timestamp(0)
+
+  user_id      Int?
+
+  booking_id   Int?
+
+  users        users? @relation(fields: [user_id], references: [id])
+
+  booking bookings? @relation(fields: [booking_id], references: [id])
+}
+
+model notifications {
+
+  id          Int      @id @default(autoincrement())
+
+  title       String
+
+  message     String
+
+  type        String
+
+  read        Boolean  @default(false)
+
+  created_at  DateTime @default(now())
+
+  user_id     Int?
+
+  users users? @relation(fields: [user_id], references: [id])
+}
+
+model activity_logs {
+  id           Int      @id @default(autoincrement())
+  action       String?  @db.VarChar(255)
+  description  String?  @db.Text
+  created_at   DateTime @default(now()) @db.Timestamp(0)
+
+  user_id      Int?
+
+  users        users?   @relation(fields: [user_id], references: [id])
+}
+
+model booking_tracking {
+
+  id          Int      @id @default(autoincrement())
+
+  booking_id  Int
+
+  status      String
+
+  message     String
+
+  created_at  DateTime @default(now())
+
+  booking bookings @relation(fields: [booking_id], references: [id])
+}
+
+model documents {
+
+  id          Int      @id @default(autoincrement())
+
+  name        String
+
+  category    String
+
+  file_url    String
+
+  size        String?
+
+  created_at  DateTime @default(now())
+
+  user_id     Int?
+
+  users users? @relation(fields: [user_id], references: [id])
+}
+
+model users {
+  id         Int         @id @default(autoincrement())
+  name       String?     @db.VarChar(255)
+  email      String?     @unique(map: "email") @db.VarChar(255)
+  password   String?     @db.VarChar(255)
+  role       users_role? @default(user)
+  created_at DateTime    @default(now()) @db.Timestamp(0)
+  bookings bookings[]
+  tickets tickets[]
+  invoices invoices[]
+  notifications notifications[]
+  assigned_bookings bookings[] @relation("AssignedTechnician")
+  activity_logs activity_logs[]
+  documents documents[]
+  
+  
+}
+
+enum users_role {
+  admin
+  user
+}

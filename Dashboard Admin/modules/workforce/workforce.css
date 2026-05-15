@@ -1,0 +1,183 @@
+.workforce-module {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 24px;
+}
+
+.workforce-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+.workforce-header h1 {
+
+    font-size: 32px;
+
+    color: #09253F;
+}
+
+.workforce-header p {
+
+    margin-top: 8px;
+
+    color: rgba(9,37,63,0.65);
+}
+
+.add-tech-btn {
+
+    background: #F26722;
+
+    border: none;
+
+    color: white;
+
+    padding: 14px 22px;
+
+    border-radius: 14px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+.workforce-stats {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 24px;
+}
+
+.workforce-card {
+
+    background: white;
+
+    padding: 28px;
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 10px 30px rgba(9,37,63,0.05);
+}
+
+.workforce-card span {
+
+    color: rgba(9,37,63,0.65);
+}
+
+.workforce-card h2 {
+
+    margin-top: 12px;
+
+    font-size: 40px;
+
+    color: #09253F;
+}
+
+.workforce-table-card {
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 24px;
+
+    box-shadow:
+        0 10px 30px rgba(9,37,63,0.05);
+}
+
+.workforce-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+}
+
+.workforce-table th {
+
+    text-align: left;
+
+    padding: 18px;
+
+    background:
+        rgba(9,37,63,0.04);
+
+    color: #09253F;
+}
+
+.workforce-table td {
+
+    padding: 18px;
+
+    border-bottom:
+        1px solid rgba(9,37,63,0.06);
+}
+
+.tech-status {
+
+    padding: 8px 14px;
+
+    border-radius: 999px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+.available {
+
+    background:
+        rgba(16,185,129,0.12);
+
+    color: #10B981;
+}
+
+.busy {
+
+    background:
+        rgba(245,158,11,0.12);
+
+    color: #F59E0B;
+}
+
+.tech-actions {
+
+    display: flex;
+
+    gap: 10px;
+}
+
+.tech-actions button {
+
+    border: none;
+
+    padding: 10px 14px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    font-size: 13px;
+}
+
+.view-btn {
+
+    background: #09253F;
+
+    color: white;
+}
+
+.assign-btn {
+
+    background: #F26722;
+
+    color: white;
+}

@@ -1,0 +1,109 @@
+.dashboard-module {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 30px;
+}
+
+.dashboard-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+.dashboard-header h1 {
+
+    font-size: 34px;
+
+    color: #09253F;
+}
+
+.dashboard-header p {
+
+    color: rgba(9,37,63,0.65);
+
+    margin-top: 8px;
+}
+
+.action-btn {
+
+    background: #F26722;
+
+    border: none;
+
+    color: white;
+
+    padding: 14px 22px;
+
+    border-radius: 14px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+.kpi-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 24px;
+}
+
+.kpi-card {
+
+    background: white;
+
+    padding: 28px;
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 10px 30px rgba(9,37,63,0.05);
+}
+
+.kpi-card span {
+
+    color: rgba(9,37,63,0.65);
+
+    font-size: 14px;
+}
+
+.kpi-card h2 {
+
+    margin-top: 16px;
+
+    font-size: 42px;
+
+    color: #09253F;
+}
+
+.analytics-layout {
+
+    display: grid;
+
+    grid-template-columns: 2fr 1fr;
+
+    gap: 24px;
+}
+
+.chart-card,
+.activity-card {
+
+    background: white;
+
+    padding: 28px;
+
+    border-radius: 24px;
+
+    min-height: 400px;
+
+    box-shadow:
+        0 10px 30px rgba(9,37,63,0.05);
+}

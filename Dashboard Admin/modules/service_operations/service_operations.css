@@ -1,0 +1,192 @@
+.operations-module {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 24px;
+}
+
+.operations-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+.operations-header h1 {
+
+    font-size: 32px;
+
+    color: #09253F;
+}
+
+.operations-header p {
+
+    color: rgba(9,37,63,0.65);
+
+    margin-top: 8px;
+}
+
+.create-btn {
+
+    background: #F26722;
+
+    border: none;
+
+    color: white;
+
+    padding: 14px 22px;
+
+    border-radius: 14px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+.operations-filters {
+
+    display: flex;
+
+    gap: 16px;
+}
+
+.operations-filters input,
+.operations-filters select {
+
+    background: white;
+
+    border: none;
+
+    padding: 14px 18px;
+
+    border-radius: 14px;
+
+    min-width: 220px;
+
+    outline: none;
+
+    box-shadow:
+        0 10px 30px rgba(9,37,63,0.04);
+}
+
+.operations-table-card {
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 24px;
+
+    box-shadow:
+        0 10px 30px rgba(9,37,63,0.05);
+
+    overflow-x: auto;
+}
+
+.operations-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+}
+
+.operations-table th {
+
+    text-align: left;
+
+    padding: 18px;
+
+    color: #09253F;
+
+    background:
+        rgba(9,37,63,0.04);
+}
+
+.operations-table td {
+
+    padding: 18px;
+
+    border-bottom:
+        1px solid rgba(9,37,63,0.06);
+}
+
+.status-badge {
+
+    padding: 8px 14px;
+
+    border-radius: 999px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+.pending {
+
+    background:
+        rgba(245,158,11,0.12);
+
+    color: #F59E0B;
+}
+
+.approved {
+
+    background:
+        rgba(59,130,246,0.12);
+
+    color: #3B82F6;
+}
+
+.assigned {
+
+    background:
+        rgba(139,92,246,0.12);
+
+    color: #8B5CF6;
+}
+
+.completed {
+
+    background:
+        rgba(16,185,129,0.12);
+
+    color: #10B981;
+}
+
+.action-buttons {
+
+    display: flex;
+
+    gap: 10px;
+}
+
+.action-buttons button {
+
+    border: none;
+
+    padding: 10px 14px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    font-size: 13px;
+}
+
+.approve-btn {
+
+    background: #F26722;
+
+    color: white;
+}
+
+.assign-btn {
+
+    background: #09253F;
+
+    color: white;
+}

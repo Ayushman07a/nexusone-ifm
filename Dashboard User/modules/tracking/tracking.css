@@ -1,0 +1,126 @@
+.tracking-module {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 28px;
+}
+
+.tracking-header h1 {
+
+    font-size: 34px;
+
+    color: #09253F;
+}
+
+.tracking-header p {
+
+    margin-top: 8px;
+
+    color: rgba(9,37,63,0.65);
+}
+
+.tracking-card {
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 28px;
+
+    margin-bottom: 24px;
+
+    box-shadow:
+        0 10px 30px rgba(9,37,63,0.05);
+}
+
+.tracking-card-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 30px;
+}
+
+.tracking-card-header h3 {
+
+    color: #09253F;
+}
+
+.status-pill {
+
+    padding: 10px 16px;
+
+    border-radius: 999px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+.timeline {
+
+    position: relative;
+
+    margin-top: 20px;
+}
+
+.timeline-item {
+
+    position: relative;
+
+    padding-left: 50px;
+
+    padding-bottom: 40px;
+
+    border-left:
+        2px solid rgba(9,37,63,0.08);
+}
+
+.timeline-dot {
+
+    position: absolute;
+
+    left: -10px;
+
+    top: 0;
+
+    width: 18px;
+
+    height: 18px;
+
+    border-radius: 50%;
+
+    background: #F26722;
+}
+
+.timeline-status {
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    color: #09253F;
+}
+
+.timeline-message {
+
+    margin-top: 8px;
+
+    color: rgba(9,37,63,0.65);
+
+    line-height: 1.6;
+}
+
+.timeline-date {
+
+    margin-top: 12px;
+
+    font-size: 13px;
+
+    color: rgba(9,37,63,0.45);
+}

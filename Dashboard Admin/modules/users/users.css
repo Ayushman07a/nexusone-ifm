@@ -1,0 +1,219 @@
+.users-module {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 24px;
+}
+
+.users-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+.users-header h1 {
+
+    font-size: 34px;
+
+    color: #09253F;
+}
+
+.users-header p {
+
+    margin-top: 8px;
+
+    color: rgba(9,37,63,0.65);
+}
+
+.add-user-btn {
+
+    background: #F26722;
+
+    border: none;
+
+    color: white;
+
+    padding: 14px 22px;
+
+    border-radius: 14px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+.users-analytics {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 24px;
+}
+
+.analytics-card {
+
+    background: white;
+
+    padding: 28px;
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 10px 30px rgba(9,37,63,0.05);
+}
+
+.analytics-card span {
+
+    color: rgba(9,37,63,0.65);
+}
+
+.analytics-card h2 {
+
+    margin-top: 12px;
+
+    font-size: 38px;
+
+    color: #09253F;
+}
+
+.users-filters {
+
+    display: flex;
+
+    gap: 16px;
+}
+
+.users-filters input,
+.users-filters select {
+
+    background: white;
+
+    border: none;
+
+    padding: 14px 18px;
+
+    border-radius: 14px;
+
+    outline: none;
+
+    min-width: 240px;
+
+    box-shadow:
+        0 10px 30px rgba(9,37,63,0.04);
+}
+
+.users-table-card {
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 24px;
+
+    box-shadow:
+        0 10px 30px rgba(9,37,63,0.05);
+
+    overflow-x: auto;
+}
+
+.users-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+}
+
+.users-table th {
+
+    text-align: left;
+
+    padding: 18px;
+
+    background:
+        rgba(9,37,63,0.04);
+
+    color: #09253F;
+}
+
+.users-table td {
+
+    padding: 18px;
+
+    border-bottom:
+        1px solid rgba(9,37,63,0.06);
+}
+
+.role-badge {
+
+    padding: 8px 14px;
+
+    border-radius: 999px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+.admin {
+
+    background:
+        rgba(239,68,68,0.12);
+
+    color: #EF4444;
+}
+
+.technician {
+
+    background:
+        rgba(59,130,246,0.12);
+
+    color: #3B82F6;
+}
+
+.user {
+
+    background:
+        rgba(16,185,129,0.12);
+
+    color: #10B981;
+}
+
+.user-actions {
+
+    display: flex;
+
+    gap: 10px;
+}
+
+.user-actions button {
+
+    border: none;
+
+    padding: 10px 14px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    font-size: 13px;
+}
+
+.view-btn {
+
+    background: #09253F;
+
+    color: white;
+}
+
+.suspend-btn {
+
+    background: #F26722;
+
+    color: white;
+}

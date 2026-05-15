@@ -1,0 +1,167 @@
+.notifications-module {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 24px;
+}
+
+.notifications-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+.notifications-header h1 {
+
+    font-size: 32px;
+
+    color: #09253F;
+}
+
+.notifications-header p {
+
+    margin-top: 8px;
+
+    color: rgba(9,37,63,0.65);
+}
+
+.send-btn {
+
+    background: #F26722;
+
+    border: none;
+
+    color: white;
+
+    padding: 14px 22px;
+
+    border-radius: 14px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+.notification-summary {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 24px;
+}
+
+.summary-card {
+
+    background: white;
+
+    padding: 28px;
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 10px 30px rgba(9,37,63,0.05);
+}
+
+.summary-card span {
+
+    color: rgba(9,37,63,0.65);
+}
+
+.summary-card h2 {
+
+    margin-top: 12px;
+
+    font-size: 40px;
+
+    color: #09253F;
+}
+
+.notifications-list {
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 24px;
+
+    box-shadow:
+        0 10px 30px rgba(9,37,63,0.05);
+}
+
+.notification-item {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 22px 0;
+
+    border-bottom:
+        1px solid rgba(9,37,63,0.06);
+}
+
+.notification-left {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 6px;
+}
+
+.notification-title {
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    color: #09253F;
+}
+
+.notification-message {
+
+    color: rgba(9,37,63,0.65);
+}
+
+.notification-badge {
+
+    padding: 8px 14px;
+
+    border-radius: 999px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+.info {
+
+    background:
+        rgba(59,130,246,0.12);
+
+    color: #3B82F6;
+}
+
+.warning {
+
+    background:
+        rgba(245,158,11,0.12);
+
+    color: #F59E0B;
+}
+
+.critical {
+
+    background:
+        rgba(239,68,68,0.12);
+
+    color: #EF4444;
+}
